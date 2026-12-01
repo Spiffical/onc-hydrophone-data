@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=77.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,7 @@ name = "onc-hydrophone-data"
 version = "0.2.2"
 description = "Tools for downloading and processing Ocean Networks Canada hydrophone data"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
 authors = [
     {name = "Spencer Bialek", email = "sbialek@uvic.ca"}
 ]
