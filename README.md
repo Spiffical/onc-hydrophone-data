@@ -52,7 +52,7 @@ DATA_DIR=./data
 
 For a guided introduction to both workflows, start with the
 **[online documentation](https://spiffical.github.io/onc-hydrophone-data/)**.
-An extended [tutorial notebook](notebooks/ONC_Data_Download_Tutorial.ipynb) is
+An extended [tutorial notebook](https://github.com/Spiffical/onc-hydrophone-data/blob/master/notebooks/ONC_Data_Download_Tutorial.ipynb) is
 also available for interactive exploration.
 
 ### Find a hydrophone
@@ -280,7 +280,7 @@ data/
 ## 📚 Documentation
 
 Docs site: **https://spiffical.github.io/onc-hydrophone-data/**  
-See the **[Tutorial Notebook](notebooks/ONC_Data_Download_Tutorial.ipynb)** for comprehensive examples including:
+See the **[Tutorial Notebook](https://github.com/Spiffical/onc-hydrophone-data/blob/master/notebooks/ONC_Data_Download_Tutorial.ipynb)** for comprehensive examples including:
 - Finding hydrophones, their locations, and deployment dates
 - Different download modes (sampling, range, specific times)
 - Parallel download optimization
@@ -290,4 +290,4 @@ See the **[Tutorial Notebook](notebooks/ONC_Data_Download_Tutorial.ipynb)** for 
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](https://github.com/Spiffical/onc-hydrophone-data/blob/master/LICENSE) for details.
